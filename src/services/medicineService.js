@@ -1,0 +1,11 @@
+import api from './api';
+
+const medicineService = {
+  getAll: (params) => api.get('/medicines', { params }),
+  getById: (id) => api.get(`/medicines/${id}`),
+  create: (data) => api.post('/medicines', data),
+  update: (id, data) => api.put(`/medicines/${id}`, data),
+  delete: (id) => api.delete(`/medicines/${id}`),
+};
+
+export default medicineService;
